@@ -2,7 +2,7 @@ import { everyApp, gatewayUrl } from "@every-app/sdk/server";
 import { d1Jar } from "./jar.ts";
 import { handle } from "./proxy.ts";
 
-const DEFAULT_UPSTREAM = "https://docuseal-62pz.onrender.com";
+const DEFAULT_UPSTREAM = "https://docuseal-f0fq.onrender.com";
 
 function gatewayHome(env: StrsealEnv): string | null {
   if (!env.GATEWAY_URL) return null;

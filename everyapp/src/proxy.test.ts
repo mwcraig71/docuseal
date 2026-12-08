@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { applySetCookies, cookieHeader, type CookieMap, type JarStore } from "./jar.ts";
 import { handle, injectBar, rewriteBody, rewriteLocation } from "./proxy.ts";
 
-const UP = "https://docuseal-62pz.onrender.com";
+const UP = "https://docuseal-f0fq.onrender.com";
 const APP = "https://strseal.apps.strinteg.dev";
 const USER = { id: "u1", email: "m@example.com" } as never;
 

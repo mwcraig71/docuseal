@@ -18,7 +18,7 @@ that sits behind the Gateway and passes every request through to Render:
   identity headers never reach Render.
 
 The Render address is the `STRSEAL_URL` setting (default
-`https://docuseal-62pz.onrender.com`); change it with
+`https://docuseal-f0fq.onrender.com`); change it with
 `pnpm everyapp configure strseal` from the Gateway checkout.
 
 ## Deploy
