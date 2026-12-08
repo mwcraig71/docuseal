@@ -20,7 +20,7 @@ export default defineEveryApp({
       name: "STRSEAL_URL",
       why: "Where STRSeal (the DocuSeal fork) runs, e.g. its Render address.",
       type: "url",
-      default: "https://docuseal-62pz.onrender.com",
+      default: "https://docuseal-f0fq.onrender.com",
     },
   ],
 });
